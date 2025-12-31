@@ -1,0 +1,181 @@
+2025-12-31 17:12:43 [INIT] Sistem başlatılıyor. OS: darwin | Max Threads: 5
+2025-12-31 17:12:43 [SYS] Tor aktif: 9050
+2025-12-31 17:12:43 [NET] Tor Bağlantısı Doğrulandı! IP: 185.220.101.18
+2025-12-31 17:12:50 [USER] Tarama başlatıldı. Hedef sayısı: 16
+
+--------------------------------------------------
+RAPOR: UnderDir
+--------------------------------------------------
+[17:12:50] [START] >>> HEDEF: UnderDir
+[17:12:52] [HTTP] HTTP OK (Code: 200)
+[17:12:52] [BYPASS] Koruma Modu: Standart
+[17:13:08] [CHROME] Screenshot: 1920x1080
+[17:13:08] [SUCCESS] Veri çekildi.
+[17:13:08] [END] <<< İŞLEM TAMAMLANDI (17.502416209s)
+
+--------------------------------------------------
+RAPOR: BASHE
+--------------------------------------------------
+[17:12:50] [START] >>> HEDEF: BASHE
+[17:12:52] [HTTP] HTTP OK (Code: 200)
+[17:12:52] [BYPASS] Koruma Modu: Standart
+[17:13:09] [CHROME] Screenshot: 1920x6135
+[17:13:09] [SUCCESS] Veri çekildi.
+[17:13:09] [END] <<< İŞLEM TAMAMLANDI (18.899611042s)
+
+--------------------------------------------------
+RAPOR: Leaked Database
+--------------------------------------------------
+[17:12:50] [START] >>> HEDEF: Leaked Database
+[17:12:55] [HTTP] HTTP OK (Code: 200)
+[17:12:55] [BYPASS] Koruma Modu: Standart
+[17:13:15] [CHROME] Screenshot: 1920x1080
+[17:13:15] [SUCCESS] Veri çekildi.
+[17:13:15] [END] <<< İŞLEM TAMAMLANDI (24.449088542s)
+
+--------------------------------------------------
+RAPOR: DarknetArmy
+--------------------------------------------------
+[17:12:50] [START] >>> HEDEF: DarknetArmy
+[17:12:53] [HTTP] HTTP OK (Code: 200)
+[17:12:53] [BYPASS] Koruma Modu: Standart
+[17:13:22] [CHROME] Screenshot: 1920x7231
+[17:13:23] [SUCCESS] Veri çekildi.
+[17:13:23] [END] <<< İŞLEM TAMAMLANDI (32.869660875s)
+
+--------------------------------------------------
+RAPOR: DeepWeb Questions and Answers
+--------------------------------------------------
+[17:13:09] [START] >>> HEDEF: DeepWeb Questions and Answers
+[17:13:11] [HTTP] HTTP OK (Code: 200)
+[17:13:11] [BYPASS] Koruma Modu: Standart
+[17:13:30] [CHROME] Screenshot: 1920x3064
+[17:13:30] [SUCCESS] Veri çekildi.
+[17:13:30] [END] <<< İŞLEM TAMAMLANDI (20.738418666s)
+
+--------------------------------------------------
+RAPOR: SuprBay
+--------------------------------------------------
+[17:13:23] [START] >>> HEDEF: SuprBay
+[17:13:26] [HTTP] HTTP OK (Code: 200)
+[17:13:26] [BYPASS] Koruma Modu: Standart
+[17:13:45] [CHROME] Screenshot: 1920x2371
+[17:13:45] [SUCCESS] Veri çekildi.
+[17:13:45] [END] <<< İŞLEM TAMAMLANDI (21.692849875s)
+
+--------------------------------------------------
+RAPOR: Out3r Space
+--------------------------------------------------
+[17:13:30] [START] >>> HEDEF: Out3r Space
+[17:13:36] [HTTP] HTTP OK (Code: 200)
+[17:13:36] [BYPASS] Koruma Modu: Standart
+[17:13:55] [CHROME] Screenshot: 1920x1080
+[17:13:55] [SUCCESS] Veri çekildi.
+[17:13:55] [END] <<< İŞLEM TAMAMLANDI (25.394304s)
+
+--------------------------------------------------
+RAPOR: Kernal
+--------------------------------------------------
+[17:13:45] [START] >>> HEDEF: Kernal
+[17:13:46] [HTTP] HTTP OK (Code: 200)
+[17:13:46] [BYPASS] Koruma Modu: Standart
+[17:14:01] [CHROME] Screenshot: 1920x1123
+[17:14:01] [SUCCESS] Veri çekildi.
+[17:14:01] [END] <<< İŞLEM TAMAMLANDI (16.012829584s)
+
+--------------------------------------------------
+RAPOR: Darkzone
+--------------------------------------------------
+[17:13:08] [START] >>> HEDEF: Darkzone
+[17:13:14] [HTTP] HTTP OK (Code: 200)
+[17:13:14] [BYPASS] Koruma Modu: Standart
+[17:14:02] [CHROME] Screenshot: 1920x2400
+[17:14:02] [SUCCESS] Veri çekildi.
+[17:14:02] [END] <<< İŞLEM TAMAMLANDI (54.651932542s)
+
+--------------------------------------------------
+RAPOR: Ghosthub
+--------------------------------------------------
+[17:12:50] [START] >>> HEDEF: Ghosthub
+[17:12:53] [HTTP] HTTP OK (Code: 200)
+[17:12:53] [BYPASS] Koruma Modu: Standart
+[17:14:11] [CHROME] Screenshot: 1920x2557
+[17:14:11] [SUCCESS] Veri çekildi.
+[17:14:11] [END] <<< İŞLEM TAMAMLANDI (1m21.16915275s)
+
+--------------------------------------------------
+RAPOR: Shadow Forum
+--------------------------------------------------
+[17:13:55] [START] >>> HEDEF: Shadow Forum
+[17:13:57] [HTTP] HTTP OK (Code: 200)
+[17:13:57] [BYPASS] Koruma Modu: Standart
+[17:14:17] [CHROME] Screenshot: 1920x3258
+[17:14:17] [SUCCESS] Veri çekildi.
+[17:14:17] [END] <<< İŞLEM TAMAMLANDI (21.642925667s)
+
+--------------------------------------------------
+RAPOR: Ramble
+--------------------------------------------------
+[17:14:02] [START] >>> HEDEF: Ramble
+[17:14:04] [HTTP] HTTP OK (Code: 200)
+[17:14:04] [BYPASS] Koruma Modu: Standart
+[17:14:19] [CHROME] Screenshot: 1920x2980
+[17:14:20] [SUCCESS] Veri çekildi.
+[17:14:20] [END] <<< İŞLEM TAMAMLANDI (17.17437275s)
+
+--------------------------------------------------
+RAPOR: onionForum
+--------------------------------------------------
+[17:14:11] [START] >>> HEDEF: onionForum
+[17:14:14] [HTTP] HTTP OK (Code: 200)
+[17:14:14] [BYPASS] Koruma Modu: Standart
+[17:14:29] [CHROME] Screenshot: 1920x1080
+[17:14:30] [SUCCESS] Veri çekildi.
+[17:14:30] [END] <<< İŞLEM TAMAMLANDI (18.151626s)
+
+--------------------------------------------------
+RAPOR: Dread
+--------------------------------------------------
+[17:14:01] [START] >>> HEDEF: Dread
+[17:14:03] [WARN] HTTP Ön Kontrol: Get "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/": tls: failed to verify certificate: x509: “dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion” certificate is not standards compliant
+[17:14:03] [BYPASS] Koruma Modu: Dread DDoS
+[17:14:41] [CHROME] Screenshot: 1920x1080
+[17:14:41] [SUCCESS] Veri çekildi.
+[17:14:41] [END] <<< İŞLEM TAMAMLANDI (40.306670583s)
+
+--------------------------------------------------
+RAPOR: BFD Forum
+--------------------------------------------------
+[17:13:15] [START] >>> HEDEF: BFD Forum
+[17:13:17] [HTTP] HTTP OK (Code: 200)
+[17:13:17] [BYPASS] Koruma Modu: Standart
+[17:14:50] [CHROME] Screenshot: 1920x7297
+[17:14:51] [SUCCESS] Veri çekildi.
+[17:14:51] [END] <<< İŞLEM TAMAMLANDI (1m36.432146916s)
+
+--------------------------------------------------
+RAPOR: Tor Forum
+--------------------------------------------------
+[17:14:17] [START] >>> HEDEF: Tor Forum
+[17:14:21] [HTTP] HTTP OK (Code: 200)
+[17:14:21] [BYPASS] Koruma Modu: Standart
+[17:14:52] [CHROME] Screenshot: 1920x2391
+[17:14:52] [SUCCESS] Veri çekildi.
+[17:14:52] [END] <<< İŞLEM TAMAMLANDI (35.054400125s)
+2025-12-31 17:14:52 [FINISH] Tüm görevler tamamlandı. Toplam Süre: 2m2.021993584s
+2025-12-31 17:18:55 [RESTART] Yeniden başlatılıyor...
+2025-12-31 17:18:55 [SYS] Tor aktif: 9050
+2025-12-31 17:18:55 [NET] Tor Bağlantısı Doğrulandı! IP: 5.255.118.151
+2025-12-31 17:19:49 [USER] Tarama başlatıldı. Hedef sayısı: 1
+
+--------------------------------------------------
+RAPOR: DarknetArmy
+--------------------------------------------------
+[17:19:49] [START] >>> HEDEF: DarknetArmy
+[17:19:50] [HTTP] HTTP OK (Code: 200)
+[17:19:50] [BYPASS] Koruma Modu: Standart
+[17:20:16] [CHROME] Screenshot: 1920x14873
+[17:20:17] [SUCCESS] Veri çekildi.
+[17:20:17] [END] <<< İŞLEM TAMAMLANDI (28.156635167s)
+2025-12-31 17:20:17 [FINISH] Tüm görevler tamamlandı. Toplam Süre: 28.210205416s
+2025-12-31 17:21:08 [EXIT] Kullanıcı çıkış yaptı.
